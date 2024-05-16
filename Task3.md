@@ -631,7 +631,6 @@ href="file:///C:/Users/AS7687~1.TRU/AppData/Local/Temp/msohtmlclip1/01/clip_colo
    Name="List Table 7 Colorful Accent 6"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -694,7 +693,6 @@ href="file:///C:/Users/AS7687~1.TRU/AppData/Local/Temp/msohtmlclip1/01/clip_colo
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
