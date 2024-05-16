@@ -4,7 +4,7 @@
 **FactMin – это разница между FactTo и FactFrom.
 Результат запроса:
 
-<items>
+ <items>
   <item>
     <Region>Center</Region>
     <PlanMin>5:45</PlanMin>
@@ -77,4 +77,4 @@
       </item>
     </items>
   </item>
-</items>
+ </items>
