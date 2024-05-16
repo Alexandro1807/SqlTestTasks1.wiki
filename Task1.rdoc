@@ -3,6 +3,7 @@
 *Fact и Plan – это количество минут;
 **FactMin – это разница между FactTo и FactFrom.
 Результат запроса:
+
 <items>
   <item>
     <Region>Center</Region>
